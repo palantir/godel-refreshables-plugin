@@ -30,7 +30,7 @@ var generateCmd = &cobra.Command{
 		if len(cfg.Refreshables) == 0 {
 			return nil
 		}
-		return plugin.Run(projectDirFlagVal, cfg, verifyFlag)
+		return plugin.Run(projectDirFlagVal, cfg, verifyFlag, cmd.OutOrStdout())
 	},
 }
 
