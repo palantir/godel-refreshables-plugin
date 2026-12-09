@@ -44,7 +44,7 @@ github.com/palantir/conjure-go-runtime/v2/conjure-go-contract/errors
 # github.com/palantir/go-metrics v1.1.1
 ## explicit; go 1.13
 github.com/palantir/go-metrics
-# github.com/palantir/godel/v2 v2.208.0
+# github.com/palantir/godel/v2 v2.210.0
 ## explicit; go 1.27.0
 github.com/palantir/godel/v2/framework/artifactresolver
 github.com/palantir/godel/v2/framework/builtintasks/installupdate/layout
@@ -95,7 +95,7 @@ github.com/palantir/pkg/tlsconfig
 # github.com/palantir/pkg/uuid v1.4.0
 ## explicit; go 1.27.0
 github.com/palantir/pkg/uuid
-# github.com/palantir/witchcraft-go-error v1.52.0
+# github.com/palantir/witchcraft-go-error v1.53.0
 ## explicit; go 1.27.0
 github.com/palantir/witchcraft-go-error
 github.com/palantir/witchcraft-go-error/internal/errors
