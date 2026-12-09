@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/dave/jennifer v1.7.1
 	github.com/palantir/conjure-go-runtime/v2 v2.99.0
-	github.com/palantir/godel/v2 v2.208.0
+	github.com/palantir/godel/v2 v2.210.0
 	github.com/palantir/pkg/cobracli v1.4.0
 	github.com/palantir/pkg/codegenfiles v1.0.1
 	github.com/palantir/pkg/refreshable v1.8.0
@@ -41,7 +41,7 @@ require (
 	github.com/palantir/pkg/specdir v1.4.0 // indirect
 	github.com/palantir/pkg/tlsconfig v1.5.0 // indirect
 	github.com/palantir/pkg/uuid v1.4.0 // indirect
-	github.com/palantir/witchcraft-go-error v1.52.0 // indirect
+	github.com/palantir/witchcraft-go-error v1.53.0 // indirect
 	github.com/palantir/witchcraft-go-logging v1.77.0 // indirect
 	github.com/palantir/witchcraft-go-params v1.52.0 // indirect
 	github.com/palantir/witchcraft-go-tracing v1.52.0 // indirect
