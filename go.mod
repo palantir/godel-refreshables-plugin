@@ -31,7 +31,7 @@ require (
 	github.com/mattn/go-runewidth v0.0.32 // indirect
 	github.com/nmiyake/pkg/errorstringer v1.1.0 // indirect
 	github.com/palantir/go-metrics v1.1.1 // indirect
-	github.com/palantir/pkg v1.3.0 // indirect
+	github.com/palantir/pkg v1.5.0 // indirect
 	github.com/palantir/pkg/bytesbuffers v1.3.0 // indirect
 	github.com/palantir/pkg/matcher v1.3.0 // indirect
 	github.com/palantir/pkg/metrics v1.11.0 // indirect
