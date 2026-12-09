@@ -102,8 +102,8 @@ github.com/palantir/witchcraft-go-logging v1.76.0 h1:s1pXaAyA4SyHdMJ5Q4wg3IUKGti
 github.com/palantir/witchcraft-go-logging v1.76.0/go.mod h1:pji3SsdQjGYF+P++SrBcxP1+taH0OAMHiNasQG73Jfk=
 github.com/palantir/witchcraft-go-params v1.52.0 h1:D0PaavCAkrpUSYuhAe7X0S2YFns6j8pZhiPWoUnjepA=
 github.com/palantir/witchcraft-go-params v1.52.0/go.mod h1:kEN3X0ZgXYQjgpFEYmGBmxYXVUSWeb+VlLQBmudqX7o=
-github.com/palantir/witchcraft-go-tracing v1.51.0 h1:GGfPg6Mlf1gkwGTNgL0kW/FhxQ6+n0w0ALTfcr0LVms=
-github.com/palantir/witchcraft-go-tracing v1.51.0/go.mod h1:xAJHuoCwGKeK201v13f2jijaFayR3jolxHyD/vp5qg4=
+github.com/palantir/witchcraft-go-tracing v1.52.0 h1:n9KdPfsBxvT5n2HJg1rvAROlDA3r8mnAMjgv/xRETUU=
+github.com/palantir/witchcraft-go-tracing v1.52.0/go.mod h1:318uz6CBPXqiikZka1DJNhPdLIVrUh4Rk2eQcoZ3Xn4=
 github.com/pierrec/lz4/v4 v4.1.34 h1:5cPY8+z/ffHDpF6Pvv5FffjtZOJJQEiG75267Ol3QtU=
 github.com/pierrec/lz4/v4 v4.1.34/go.mod h1:R7aiqKav9M7+k1JW19D7y7rcavDvw9Te/YTdFJyNXBs=
 github.com/pkg/errors v0.8.1/go.mod h1:bwawxfHBFNV+L2hUp1rHADufV3IMtnDRdf1r5NINEl0=
